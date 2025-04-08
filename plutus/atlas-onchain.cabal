@@ -79,6 +79,8 @@ library
   exposed-modules:
     GeniusYield.OnChain.AStakeValidator
     GeniusYield.OnChain.AStakeValidator.Compiled
+    GeniusYield.OnChain.BetRef
+    GeniusYield.OnChain.BetRef.Compiled
     GeniusYield.OnChain.Examples.ReadOracle
     GeniusYield.OnChain.Examples.ReadOracle.Compiled
     GeniusYield.OnChain.FakeCoin
@@ -88,12 +90,14 @@ library
     GeniusYield.OnChain.TestToken
     GeniusYield.OnChain.TestToken.Compiled
 
-  build-depends: base ^>=4.18.2
+  build-depends:
+    atlas-onchain-common,
+    base ^>=4.18.2,
+
   -- Cardano libraries which are not on hackage. Their version is pinned in @cabal.project@ file.
   build-depends:
     bytestring,
     containers,
-    plutus-core,
     plutus-ledger-api,
     plutus-tx,
     plutus-tx-plugin,
