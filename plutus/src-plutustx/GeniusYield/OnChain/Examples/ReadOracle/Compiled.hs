@@ -10,15 +10,13 @@ module GeniusYield.OnChain.Examples.ReadOracle.Compiled (
   writeReadOracleValidator,
 ) where
 
-import PlutusTx qualified
-
-import GeniusYield.OnChain.Examples.ReadOracle
-
 import Data.ByteString (ByteString)
 import Data.ByteString.Short (fromShort)
 import Data.Function ((&))
 import Data.Set qualified as Set
+import GeniusYield.OnChain.Examples.ReadOracle
 import PlutusLedgerApi.Common (serialiseCompiledCode)
+import PlutusTx qualified
 import PlutusTx.Blueprint
 
 readOracleValidatorBP :: ContractBlueprint
